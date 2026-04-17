@@ -1,0 +1,57 @@
+/* =========================================
+   CAROUSEL SECTION
+   ========================================= */
+
+.carousel-section {
+    padding-bottom: 0px;
+}
+
+.carousel-container {
+    height: 550px;
+    border-radius: 30px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: var(--shadow-soft);
+}
+
+.carousel-slide-active {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.carousel-img-bg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    transition: opacity 0.8s ease-in-out;
+}
+
+.carousel-overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+}
+
+.carousel-info {
+    position: absolute;
+    bottom: 60px;
+    left: 60px;
+    color: white;
+    z-index: 5;
+    transition: opacity 0.8s ease-in-out, transform 0.8s ease-in-out;
+}
+
+.carousel-info h3 {
+    font-size: 3.5rem;
+    letter-spacing: 2px;
+}
+
+@media (max-width: 768px) {
+    .carousel-container { height: 400px; }
+    .carousel-info { left: 30px; bottom: 30px; }
+    .carousel-info h3 { font-size: 2.5rem; }
+}

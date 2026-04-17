@@ -1,0 +1,68 @@
+/* =========================================
+   CONTACT SECTION
+   ========================================= */
+
+.contact-section {
+    padding: 120px 0;
+    text-align: center;
+    background-color: transparent;
+}
+
+.contact-container h3 { 
+    font-size: 3rem; 
+    margin-bottom: 25px; 
+    font-family: var(--font-heading);
+}
+
+.contact-container p {
+    font-size: 1.2rem;
+    opacity: 0.8;
+    max-width: 600px;
+    margin: 0 auto 40px;
+}
+
+.social-btns { 
+    display: flex; 
+    justify-content: center; 
+    gap: 25px; 
+    margin-top: 50px; 
+}
+
+.social-btn {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    color: var(--text-color);
+    border: 1px solid rgba(0,0,0,0.1);
+    transition: var(--transition-mid);
+    background: transparent;
+    text-decoration: none;
+}
+
+.social-btn:hover {
+    background-color: var(--primary-color);
+    color: var(--btn-text);
+    border-color: var(--primary-color);
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Specific button colors if needed on hover, though original uses primary-color */
+
+@media (max-width: 768px) {
+    .contact-container h3 {
+        font-size: 2.2rem;
+    }
+    .social-btns {
+        gap: 15px;
+    }
+    .social-btn {
+        width: 60px;
+        height: 60px;
+        font-size: 1.5rem;
+    }
+}
