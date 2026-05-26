@@ -1,10 +1,11 @@
 import React from 'react';
-import './WhatsappFloat.css';
+import { siteConfig } from '../../data/contentData';
+import './WhatsAppFloat.css';
 
-const WhatsappFloat = () => {
+const WhatsAppFloat = () => {
     return (
         <a 
-            href="https://wa.me/YOUR_NUMBER" 
+            href={`https://wa.me/${siteConfig.whatsappNumber}`} 
             className="whatsapp-float pulse" 
             target="_blank" 
             rel="noopener noreferrer" 
@@ -15,4 +16,4 @@ const WhatsappFloat = () => {
     );
 };
 
-export default WhatsappFloat;
+export default WhatsAppFloat;

@@ -23,6 +23,8 @@ const Catalog = () => {
                             title={product.title}
                             desc={product.desc}
                             img={product.img}
+                            price={product.price}
+                            whatsappMessage={product.whatsappMessage}
                             addToRef={addToRef}
                         />
                     ))}

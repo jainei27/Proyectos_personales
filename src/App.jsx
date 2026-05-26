@@ -6,10 +6,10 @@ import Hero from './components/sections/Hero';
 import Carousel from './components/sections/Carousel';
 import EmotionalSection from './components/sections/EmotionalSection';
 import Catalog from './components/sections/Catalog';
-import Testimonials from './components/sections/Testimonials';
+import ValueProposition from './components/sections/ValueProposition';
 import Contact from './components/sections/Contact';
 import Footer from './components/layout/Footer';
-import WhatsappFloat from './components/common/WhatsappFloat';
+import WhatsAppFloat from './components/common/WhatsAppFloat';
 
 const AppContent = () => {
     const { isChanging } = useTheme();
@@ -19,17 +19,17 @@ const AppContent = () => {
         <div className={`app-wrapper ${isChanging ? 'fade-out' : 'fade-in'}`}>
             <Header onOpenSidebar={() => setIsSidebarOpen(true)} />
             <Sidebar isOpen={isSidebarOpen} onClose={() => setIsSidebarOpen(false)} />
-            
+
             <main id="content-container">
                 <Hero />
                 <Carousel />
                 <EmotionalSection />
                 <Catalog />
-                <Testimonials />
+                <ValueProposition />
                 <Contact />
             </main>
             <Footer />
-            <WhatsappFloat />
+            <WhatsAppFloat />
         </div>
     );
 };
